@@ -86,6 +86,10 @@ export default function Experience() {
 
 
 
+                            {experience.focus && (
+                                <p className="mt-3 font-medium text-slate-200">{experience.focus}</p>
+                            )}
+
                             {/* Description */}
                             <p className="mt-5 leading-8 text-slate-400">
 

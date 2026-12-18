@@ -1,6 +1,7 @@
 export const EXPERIENCES = [
 {
-role: "Senior Software Developer",
+    role: "Senior Software Developer",
+    focus: "Myanmar Payment Union (MPU) & Payment Gateway System",
 
 
     period: "Nov 2024 - Present",
@@ -33,6 +34,7 @@ role: "Senior Software Developer",
 
 {
     role: "Full Stack Developer",
+    focus: undefined,
 
     period: "Nov 2018 - Oct 2024",
 
@@ -62,6 +64,7 @@ role: "Senior Software Developer",
 
 {
     role: "Volunteer Software Projects",
+    focus: "YCDC and MCDC",
 
     period: "2018 - 2020",
 

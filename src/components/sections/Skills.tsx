@@ -4,50 +4,22 @@ import { motion } from "motion/react";
 import Container from "@/components/ui/Container";
 
 const skillGroups = [
-{
-title: "Backend Development",
-skills: [
-"C#",
-".NET",
-"ASP.NET Core",
-"Entity Framework Core",
-"REST APIs",
-"API Integration",
-],
-},
-{
-title: "Database & Storage",
-skills: [
-"PostgreSQL",
-"SQL Server",
-"MySQL",
-"Redis",
-"Dapper",
-"Database Design",
-],
-},
-{
-title: "DevOps & Development Tools",
-skills: [
-"Docker",
-"Git",
-"GitLab",
-"CI/CD",
-"IIS",
-"Serilog",
-],
-},
-{
-title: "Architecture & Engineering",
-skills: [
-"System Design",
-"RESTful Architecture",
-"Repository Pattern",
-"Performance Optimization",
-"Background Jobs",
-"Logging & Monitoring",
-],
-},
+    {
+        title: "Application Development",
+        skills: ["C#", ".NET / .NET Core", "ASP.NET Core", "REST APIs", "Angular", "Blazor"],
+    },
+    {
+        title: "Database & Storage",
+        skills: ["PostgreSQL", "SQL Server", "MySQL", "Redis", "Entity Framework Core", "LINQ", "Dapper"],
+    },
+    {
+        title: "DevOps & Tools",
+        skills: ["Docker", "Docker Compose", "IIS", "Postman", "Swagger / OpenAPI", "WinSCP", "PuTTY"],
+    },
+    {
+        title: "Architecture & Security",
+        skills: ["JWT Authentication", "Role-Based Authorization", "Clean Architecture", "SOLID Principles", "Microservices", "System Design", "Database Design"],
+    },
 ];
 
 export default function Skills() {

@@ -11,7 +11,8 @@ export default function SocialLinks() {
                 <Link
                     key={item.name}
                     href={item.href}
-                    target="_blank"
+                    aria-label={item.name}
+                    target={item.icon === "email" ? undefined : "_blank"}
                     rel="noopener noreferrer"
                     className="text-slate-400 transition-all duration-300 hover:scale-125 hover:text-blue-400"
                 >

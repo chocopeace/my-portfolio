@@ -1,22 +1,7 @@
-export const SOCIAL_LINKS = [
-  {
-    name: "GitHub",
-    href: "https://github.com/yourgithub",
-    icon: "github",
-  },
-  {
-    name: "LinkedIn",
-    href: "https://linkedin.com/in/yourlinkedin",
-    icon: "linkedin",
-  },
-  {
-    name: "Facebook",
-    href: "https://facebook.com/yourfacebook",
-    icon: "facebook",
-  },
-  {
-    name: "Email",
-    href: "mailto:your@email.com",
-    icon: "email",
-  },
-];
+import { CONTACT_INFO } from "@/constants/contact";
+
+export const SOCIAL_LINKS = CONTACT_INFO.map(({ label, href, icon }) => ({
+    name: label,
+    href,
+    icon,
+}));

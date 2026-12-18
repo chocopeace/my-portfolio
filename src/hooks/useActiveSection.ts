@@ -13,14 +13,6 @@ export default function useActiveSection() {
 
     if (sections.length === 0) return;
 
-    const getSectionFromHash = () => {
-      const hash = window.location.hash.slice(1);
-
-      return sections.some((section) => section.id === hash)
-        ? hash
-        : sections[0].id;
-    };
-
     const updateActiveSection = () => {
       const threshold = 160;
       let current = sections[0].id;
@@ -58,9 +50,6 @@ export default function useActiveSection() {
         window.history.replaceState(null, "", nextUrl);
       }
     };
-
-    // Keep the current hash during initial page loading.
-    setActiveSection(getSectionFromHash());
 
     // Wait for the browser to restore the initial scroll position.
     const frame = window.requestAnimationFrame(updateActiveSection);

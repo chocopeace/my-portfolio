@@ -34,12 +34,12 @@ className="mx-auto max-w-2xl text-center"
 Contact </p>
 
                 <h2 className="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-5xl">
-                    Let's work together
+                    Let&apos;s work together
                 </h2>
 
                 <p className="mx-auto mt-5 max-w-xl text-base leading-7 text-slate-400 sm:text-lg">
                     Have a project, an opportunity, or just want to
-                    connect? I'd love to hear from you.
+                    connect? I&apos;d love to hear from you.
                 </p>
             </motion.div>
 
@@ -51,7 +51,7 @@ Contact </p>
                 viewport={{ once: true }}
                 className="mx-auto mt-12 grid max-w-4xl gap-5 sm:grid-cols-2 lg:grid-cols-3"
             >
-                {CONTACT_INFO.map((item, index) => {
+                {CONTACT_INFO.map((item) => {
                     const key = item.label.toLowerCase();
                     const Icon =
                         CONTACT_ICONS[key] ?? FaGlobe;

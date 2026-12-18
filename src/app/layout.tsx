@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/constants/site";
 import "./globals.css";
+import { ThemeProvider } from "@/components/providers/ThemeProvider";
 
 
 export const metadata: Metadata = {
 
-      metadataBase: new URL(
-        "http://localhost:3005"
-    ),
+    metadataBase: SITE_URL,
 
-    title: "Zin Thwe Soe | Backend Software Engineer",
+    title: "Zin Thwe Soe | Senior Software Developer",
 
     description:
-        "Backend Software Engineer specializing in .NET, PostgreSQL, Docker, Redis and scalable enterprise applications.",
+        "Senior Software Developer building web APIs and enterprise applications for payments, billing, and HR.",
 
 
     keywords: [
@@ -35,10 +35,10 @@ export const metadata: Metadata = {
     openGraph: {
 
         title:
-            "Zin Thwe Soe | Backend Software Engineer",
+            "Zin Thwe Soe | Senior Software Developer",
 
         description:
-            "Building scalable backend systems using modern technologies.",
+            "Web APIs, payments, billing, and HR systems.",
 
         type: "website",
 
@@ -55,10 +55,10 @@ export const metadata: Metadata = {
             "summary_large_image",
 
         title:
-            "Zin Thwe Soe | Backend Software Engineer",
+            "Zin Thwe Soe | Senior Software Developer",
 
         description:
-            "Backend Engineer Portfolio",
+            "Senior Software Developer Portfolio",
 
     },
 
@@ -73,10 +73,12 @@ export default function RootLayout({
 
     return (
 
-        <html lang="en">
+        <html lang="en" suppressHydrationWarning>
 
             <body>
-                {children}
+                <ThemeProvider>
+                    {children}
+                </ThemeProvider>
             </body>
 
         </html>

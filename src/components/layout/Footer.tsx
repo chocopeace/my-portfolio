@@ -21,7 +21,7 @@ return ( <footer className="border-t border-slate-800/80 bg-slate-950/60"> <Cont
 ZSOE <span className="text-blue-400">.</span> </span>
 
                         <p className="mt-2 text-sm text-slate-400">
-                            Backend Software Engineer
+                            Senior Software Developer
                         </p>
                     </a>
 

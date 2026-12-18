@@ -30,7 +30,7 @@ export default function User() {
                         className="space-y-6"
                     >
                         <span className="font-semibold text-blue-400">
-                            Hi, I'm
+                            Hi, I&apos;m
                         </span>
 
                         <h1 className="text-5xl font-bold leading-tight md:text-6xl">
@@ -38,18 +38,13 @@ export default function User() {
                         </h1>
 
                         <h2 className="text-3xl text-slate-300">
-                            Backend Software Engineer
+                            Senior Software Developer
                         </h2>
 
                         <p className="max-w-2xl text-lg leading-8 text-slate-400">
-                            I build scalable backend applications using
-                            <span className="text-slate-200"> .NET</span>,
-                            <span className="text-slate-200"> PostgreSQL</span>,
-                            <span className="text-slate-200"> Docker</span>,
-                            <span className="text-slate-200"> Redis</span> and
-                            modern cloud technologies. I enjoy solving complex
-                            problems and creating reliable, maintainable software
-                            that delivers real business value.
+                            I build web APIs and enterprise applications with C#, ASP.NET Core,
+                            SQL Server, and PostgreSQL. My work spans payments, billing,
+                            and HR systems.
                         </p>
 
                         <div className="flex flex-wrap gap-4">
@@ -58,10 +53,10 @@ export default function User() {
                             </Button>
 
                             <Button
-                                href="/Bachelor-S.jpg"
+                                href="#experience"
                                 variant="outline"
                             >
-                                Download Resume
+                                Work Experience
                             </Button>
                         </div>
 
@@ -90,7 +85,7 @@ export default function User() {
                                 repeat: Infinity,
                                 ease: "easeInOut",
                             }}
-                            className="relative"
+                            className="relative w-full max-w-[402px]"
                         >
                             {/* Glow */}
                             <div className="absolute inset-0 scale-110 rounded-[40px] bg-gradient-to-r from-blue-500/30 via-purple-500/20 to-cyan-500/30 blur-3xl " />
@@ -98,7 +93,7 @@ export default function User() {
                             {/* Card */}
                             <div className="relative overflow-hidden rounded-[32px] border border-slate-700 bg-slate-900/70 p-5 shadow-2xl backdrop-blur-xl">
 
-                                <div className="relative h-[420px] w-[min(360px,calc(100vw-4rem))]">
+                                <div className="relative aspect-[6/7] w-full">
 
                                     <Image
                                         src="/profile_image.png"
@@ -106,7 +101,7 @@ export default function User() {
                                         fill
                                         sizes="(max-width: 768px) 100vw, 360px"
                                         className="object-contain"
-                                        priority
+                                        loading="eager"
                                     />
 
                                 </div>

@@ -1,109 +1,57 @@
-"use client";
-
 import Container from "@/components/ui/Container";
-import { motion } from "motion/react";
+
+const education = [
+    {
+        credential: "Bachelor of Science in Mathematics",
+        institution: "University of East Yangon",
+        period: "2013–2016",
+    },
+    {
+        credential: "Diploma of Software Engineering",
+        institution: "University of Yangon",
+        period: "2016–2017",
+    },
+    {
+        credential: "Software Solution Certificate",
+        institution: "Gusto",
+        period: "2016",
+    },
+];
 
 export default function About() {
-return ( <section id="about" className="scroll-mt-24 py-24" > <Container> <div className="grid gap-12 lg:grid-cols-2">
-            {/* Left Content */}
-            <motion.div
-            initial={{
-            opacity: 0,
-            x: -40,
-            }}
-            whileInView={{
-            opacity: 1,
-            x: 0,
-            }}
-            transition={{
-            duration: 0.7,
-            }}
-            viewport={{
-            once: true,
-            }}
-            > <p className="font-semibold text-blue-400">
-            About Me </p>
+    return (
+        <section id="about" className="scroll-mt-24 py-24">
+            <Container>
+                <div className="grid gap-12 lg:grid-cols-2">
+                    <div>
+                        <h2 className="text-4xl font-bold">About me</h2>
+                        <p className="mt-6 text-lg leading-8 text-slate-400">
+                            I develop web APIs and enterprise applications for payments,
+                            billing, HR, and public services. My work covers partner
+                            integrations, transaction workflows, and large-volume data imports.
+                        </p>
+                        <p className="mt-4 text-lg leading-8 text-slate-400">
+                            My background includes full-stack development with Angular,
+                            biometric device integration, and backend development with
+                            C# and ASP.NET Core.
+                        </p>
+                    </div>
 
-
-                    <h2 className="mt-4 text-4xl font-bold">
-                        Building reliable backend systems
-                        with modern technologies
-                    </h2>
-
-                    <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-400">
-                        I am a Backend Software Engineer specializing
-                        in building scalable and maintainable applications.
-                        My main expertise is the .NET ecosystem,
-                        PostgreSQL, Docker, Redis and API-driven systems.
-                    </p>
-
-                    <p className="mt-4 text-lg leading-8 text-slate-400">
-                        I enjoy designing clean architectures,
-                        improving system performance, and solving
-                        complex business problems through technology.
-                    </p>
-                </motion.div>
-
-                {/* Right Stats */}
-                <motion.div
-                    initial={{
-                        opacity: 0,
-                        x: 40,
-                    }}
-                    whileInView={{
-                        opacity: 1,
-                        x: 0,
-                    }}
-                    transition={{
-                        duration: 0.7,
-                    }}
-                    viewport={{
-                        once: true,
-                    }}
-                    className="grid gap-6 sm:grid-cols-2 lg:grid-cols-2"
-                >
-                    <StatCard
-                        number="8+"
-                        label="Years Professional Experience"
-                    />
-
-                    <StatCard
-                        number="5+"
-                        label="Years Coding"
-                    />
-
-                    <StatCard
-                        number="10+"
-                        label="Projects"
-                    />
-
-                    <StatCard
-                        number="8+"
-                        label="Technologies"
-                    />
-                </motion.div>
-            </div>
-        </Container>
-    </section>
-);
-
-}
-
-function StatCard({
-number,
-label,
-}: {
-number: string;
-label: string;
-}) {
-return ( <div className="group rounded-2xl border border-slate-700 bg-slate-900/60 p-6 backdrop-blur transition-all duration-300 hover:-translate-y-2 hover:border-blue-500/50 hover:shadow-xl"> <h3 className="text-4xl font-bold text-blue-400 transition-transform duration-300 group-hover:scale-110">
-{number} </h3>
-
-```
-        <p className="mt-3 text-slate-400">
-            {label}
-        </p>
-    </div>
-);
-
+                    <div className="rounded-3xl border border-slate-700 bg-slate-900/60 p-6 sm:p-8">
+                        <h3 className="text-2xl font-bold">Education</h3>
+                        <ul className="mt-4 divide-y divide-slate-500/20">
+                            {education.map(({ credential, institution, period }) => (
+                                <li key={credential} className="py-4 last:pb-0">
+                                    <p className="font-semibold">{credential}</p>
+                                    <p className="mt-1 text-sm text-slate-400">
+                                        {institution} · {period}
+                                    </p>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                </div>
+            </Container>
+        </section>
+    );
 }

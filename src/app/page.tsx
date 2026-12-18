@@ -9,7 +9,10 @@ import Contact from "@/components/sections/Contact";
 import Footer from "@/components/layout/Footer";
 import ScrollReset from "@/components/ui/ScrollReset";
 
-export default function Home() {
+import { getProjectsWithImages } from "@/lib/project-images";
+
+export default async function Home() {
+  const projects = await getProjectsWithImages();
   return (
     <main className="pt-20">
 
@@ -25,7 +28,7 @@ export default function Home() {
 
       <Skills />
 
-      <Projects />
+      <Projects projects={projects} />
 
       <Experience />
 
